@@ -14,7 +14,7 @@ On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `T
 
 ## Limitations
 
-You cannot enter a value over 20.000 Hertz for any key. If you prepare a tuning with any key over "20000" that tuning will give an error.
+You cannot enter a value over 20.000 Hertz for any key. If you prepare a tuning with any key over "20000" value, that tuning will give an error to load and will not produce any sounds.
 
 ## Controls
 
