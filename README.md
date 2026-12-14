@@ -12,6 +12,10 @@ Add a `.txt` file to `Tunings/` with a `Key` and `Frequency` header and one row 
 
 On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `Tunings/` folder when the page loads. For local development or other hosts, add the new filename to `Tunings/index.json` as well. Choose **Edit** to adjust frequencies in the browser, then **Save** to download the current tuning as `NewTuning.txt`.
 
+## Limitations
+
+You cannot enter a value over 20.000 Hertz for any key. If you prepare a tuning with any key over "20000" that tuning will give an error.
+
 ## Controls
 
 - Play with the matching keys on your keyboard or click a key.
@@ -19,3 +23,8 @@ On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `T
 - Enable **Edit** to change frequencies without playing notes.
 - Enable **Sustain** to let released notes fade out over three seconds.
 - Use the switch in the top-right corner to change themes.
+
+## Random references
+
+https://pianointune.blogspot.com/2010/08/musical-note-frequencies.html 
+https://en.wikipedia.org/wiki/List_of_integer_sequences
