@@ -1,3 +1,5 @@
+import * as Tone from "https://cdn.jsdelivr.net/npm/tone@15.1.22/+esm";
+
 const KEYS = [
   ..."ZXCVBNMASDFGHJKLQWERTYUIOP1234567890",
 ];
@@ -169,26 +171,26 @@ function setFrequency(key, inputValue) {
   noteMessage.textContent = `${key} is now tuned to ${formatFrequency(value)} Hz.`;
 }
 
-async function loadTone() {
-  if (audio) return audio;
+function loadTone() {
+  const startPromise = Tone.start();
   if (!audioPromise) {
-    audioPromise = (async () => {
-      const Tone = await import("https://cdn.jsdelivr.net/npm/tone@15.1.22/+esm");
-      await Tone.start();
+    audioPromise = startPromise.then(() => {
       const synth = new Tone.PolySynth(Tone.Synth, {
         maxPolyphony: 36,
         oscillator: { type: "sine" },
         envelope: { attack: 0.015, decay: 0.08, sustain: 0.65, release: 0.28 },
-      }).toDestination();
+      });
+      synth.volume.value = -12;
+      synth.connect(new Tone.Limiter(-3).toDestination());
       audio = { Tone, synth };
       noteMessage.textContent = "Sound is ready. Play a note or explore a different tuning.";
       return audio;
-    })().catch((error) => {
+    }).catch((error) => {
       audioPromise = undefined;
       throw error;
     });
   }
-  return audioPromise;
+  return Promise.all([startPromise, audioPromise]).then(([, engine]) => engine);
 }
 
 async function startNote(key) {
@@ -295,6 +297,8 @@ async function discoverTunings() {
     option.dataset.filename = filename;
     tuningSelect.append(option);
   }
+  const pianoTuning = [...tuningSelect.options].find((option) => option.dataset.filename === "PianoC4.txt");
+  if (pianoTuning) tuningSelect.value = pianoTuning.value;
   if (!tuningDiscoveryWarning && listing) {
     tuningDiscoveryWarning = "No tuning files were found in the repository folder; showing the local catalog.";
   }
