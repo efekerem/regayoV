@@ -2,6 +2,10 @@
 
 A browser-based keyboard instrument built with static HTML, CSS, and JavaScript. No build step is required; the site can be hosted on GitHub Pages.
 
+![Voyager Golden Record cover, photographed by NASA/JPL](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/500px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)
+
+Logo image: [Voyager Golden Record cover, NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), public domain.
+
 ## Run locally
 
 Serve this folder over HTTP (for example, with `npx serve .`) and open the local address. The browser's audio engine starts after the first note is played. An internet connection is needed to load Tone.js and Open Sans.
