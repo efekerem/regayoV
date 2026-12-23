@@ -2,6 +2,9 @@
 
 A browser-based keyboard instrument inspired by the [Voyager Golden Record](https://en.wikipedia.org/wiki/Voyager_Golden_Record) and Emir Minas.
 
+Play it here:
+https://efekerem.github.io/regayoV/ 
+
 ![Voyager Golden Record cover, photographed by NASA/JPL](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/500px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)
 
 Logo image: [Voyager Golden Record cover, NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), public domain.
@@ -14,11 +17,13 @@ You can also serve this folder over HTTP (for example, with `npx serve .`) and o
 
 ### Add a tuning
 
-When you host this instrument locally, or fork it on your own GitHub Pages, you can create new Tunings.
+When you host this instrument locally, or fork it on your own GitHub Pages, you can also change the list of Tunings it plays.
 
 Add a `.txt` file to `Tunings/` with a `Key` and `Frequency` header and one row for each of the 36 instrument keys. Use `Tunings/EmptyTemplate.txt` as a starting point. Frequencies are in hertz; use `0` for a silent key.
 
 On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `Tunings/` folder when the page loads. For local development or other hosts, add the new filename to `Tunings/index.json` as well. Choose **Edit** to adjust frequencies in the browser, then **Save** to download the current tuning as `NewTuning.txt`.
+
+Please do share interesting Tunings you create with me by email eksozeri@hotmail.com or [submit them as an issue to be added in this project here](https://github.com/efekerem/regayoV/issues/new/choose).
 
 ## Controls
 
@@ -30,7 +35,9 @@ On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `T
 
 ## Limitations
 
-This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio framework and cannot produce sounds over 20.000 Hz. Therefore you cannot enter a value over "20000" for any key. If you prepare a tuning with a key over "20000" value, that tuning will give an error to load and will not produce any sounds.
+This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio framework and cannot produce sounds over 20.000 Hz. Therefore you cannot enter a value over "20000" for any key. 
+
+For your own local instance, if you prepare a tuning file with a key over "20000" value, that tuning will give an error to load and will not produce any sounds.
 
 ## Random references
 
@@ -42,7 +49,7 @@ This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio fra
 
 -   1regayoV: Voyager 1 spacecraft's journey within the solar system, each keyboard spans from Earth Launch (September 1977 at	1.008 AU is 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (Aug 2012 (Heliopause) 121.600 AU is 36 (key "0") --> 20,000.00 Hz).
 -   2regayoV: Voyager 2 spacecraft's journey within the solar system, each keyboard spans from Earth Launch (August 1977 at	1.012 AU is 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (November 2018 (Heliopause) 119.000 AU is 36 (key "0") --> 20,000.00 Hz).
--   EmptyTemplate: As is.
+-   EmptyTemplate: Produces no sounds. Use this as a template to map 36 keys with frequencies in your custom instrument tuning.
 -   Fibonacci: https://oeis.org/A000045
 -   HighlyTotient: https://oeis.org/A097942
 -   JordanPolya: https://oeis.org/A001013
@@ -53,7 +60,7 @@ This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio fra
 -   PianoC4just: https://en.wikipedia.org/wiki/Just_intonation
 -   PowersOf2: https://oeis.org/A000079
 -   PrimeNumbers: https://oeis.org/A000040 
--   Simple100: 100 to 3600
+-   Simple100: 100 Hz to 3600 Hz in 36 steps
 -   Triangular: https://oeis.org/A000217
 
 ## Story
