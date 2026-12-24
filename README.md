@@ -1,31 +1,31 @@
 # regayoV
 
-A browser-based keyboard instrument inspired by the [Voyager Golden Record](https://en.wikipedia.org/wiki/Voyager_Golden_Record) and Emir Minas.
+:artificial_satellite: .-. . --. .- -.-- --- ...- :comet: 
 
-While most online midi/sf2 instruments take the piano as the visual guide, and then add the option to press physical keyboard keys of a user's device as an input for the virtual piano; regayoV builds it backwards: The 36 keys of the device keyboard is _the_ instrument, and the user chooses which key plays what frequency.
+A browser-based keyboard instrument inspired by the [Voyager Golden Record](https://en.wikipedia.org/wiki/Voyager_Golden_Record) and Emir Minas :sunny:
+
+While most online midi/sf2 instruments take the piano as the visual guide :musical_keyboard: and then add the option to press physical keyboard keys of a user's device as an input for the virtual piano; **regayoV** builds it backwards: The 36 keys of the device keyboard is _the_ instrument, and the user chooses which key plays what frequency.
 
 Play it here:
-https://efekerem.github.io/regayoV/ 
-
-Available in light and dark modes:
+## :heart: [efekerem.github.io/regayoV](https://efekerem.github.io/regayoV/) :heart:
 
 ![light-mode](https://github.com/efekerem/regayoV/blob/main/Screenshots/regayoV-screenshot-light.png)
 
 ![dark-mode](https://github.com/efekerem/regayoV/blob/main/Screenshots/regayoV-screenshot-dark.png)
 
-## Logo
+## :dvd: Logo 
 
 ![Voyager Golden Record cover, photographed by NASA/JPL](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/330px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)
 
 Logo image credits: [Voyager Golden Record cover, NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), public domain.
 
-## Fork and modify, run on GitHub Pages or locally
+## :fork_and_knife: Fork and modify, run on GitHub Pages or locally
 
 The instrument is built with static HTML, CSS, and JavaScript, and it can be hosted on GitHub Pages. Just fork the whole repository, deploy Pages from the settings, add or change tunings as you wish (see below).
 
 You can also serve this folder over HTTP (for example, with `npx serve .`) and open the local address. The browser's audio engine starts after the first note is played. An internet connection is needed to load [Tone.js](https://github.com/Tonejs/Tone.js/) and Open Sans.
 
-### Add a tuning
+### :musical_note: Add a tuning
 
 When you host this instrument locally, or fork it on your own GitHub Pages, you can also change the list of Tunings it plays.
 
@@ -35,7 +35,7 @@ On GitHub Pages, the tuning menu discovers `.txt` files from the repository's `T
 
 Please do share interesting Tunings you create with me by email eksozeri@hotmail.com or [submit them as an issue to be added in this project here](https://github.com/efekerem/regayoV/issues/new/choose).
 
-## Controls
+## :control_knobs: Controls
 
 - Choose a tuning from the menu (`PianoC4` is chosen by default).
 - Press the matching keys on your keyboard or click a key with your mouse.
@@ -43,19 +43,19 @@ Please do share interesting Tunings you create with me by email eksozeri@hotmail
 - Enable **Sustain** to let released notes fade out over three seconds.
 - Use the switch in the top-right corner to change themes.
 
-## Limitations
+## :heavy_division_sign: Limitations
 
 This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio framework and cannot produce sounds over 20.000 Hz. Therefore you cannot enter a value over "20000" for any key. 
 
 For your own local instance, if you prepare a tuning file with a key over "20000" value, that tuning will give an error to load and will not produce any sounds.
 
-## References and inspiration
+## :children_crossing: References and inspiration
 
 - [Tone.js](https://github.com/Tonejs/Tone.js/)
 - https://pianointune.blogspot.com/2010/08/musical-note-frequencies.html
 - https://en.wikipedia.org/wiki/List_of_integer_sequences
 
-## Notes on Tunings
+## :1234: Notes on Tunings
 
 -   1regayoV: Voyager 1 spacecraft's journey within the solar system in 36 key steps, from Earth Launch (September 1977 at 1.008 AU = 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (Aug 2012 at 121.600 AU = 36 (key "0") --> 20,000.00 Hz).
 -   2regayoV: Voyager 2 spacecraft's journey within the solar system in 36 key steps, from Earth Launch (August 1977 at	1.012 AU = 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing (November 2018 (Heliopause) 119.000 AU = 36 (key "0") --> 20,000.00 Hz).
@@ -73,7 +73,7 @@ For your own local instance, if you prepare a tuning file with a key over "20000
 -   Simple100: 100 Hz to 3600 Hz in 36 steps
 -   Triangular: https://oeis.org/A000217
 
-## Story
+## :scroll: Story
 
 On December 27, 2026, a dark, spherical object the size of a football entered Earth's atmosphere near the South Pole. Strangely undetected by meteorite monitoring satellites, it was discovered by a field team from the Antarctic Climate Research (ANC) during a routine patrol. Along with other meteorites collected from the region, the ANC shipped the object to the European Space Agency (ESA) campus near Leiden, Netherlands—one of the world's leading institutions for meteorite research.
 
