@@ -49,7 +49,7 @@ This instrument uses [Tone.js](https://github.com/Tonejs/Tone.js/) web audio fra
 
 For your own local instance, if you prepare a tuning file with a key over "20000" value, that tuning will give an error to load and will not produce any sounds.
 
-## Random references
+## References and inspiration
 
 - [Tone.js](https://github.com/Tonejs/Tone.js/)
 - https://pianointune.blogspot.com/2010/08/musical-note-frequencies.html
@@ -57,8 +57,8 @@ For your own local instance, if you prepare a tuning file with a key over "20000
 
 ## Notes on Tunings
 
--   1regayoV: Voyager 1 spacecraft's journey within the solar system, each keyboard spans from Earth Launch (September 1977 at	1.008 AU is 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (Aug 2012 (Heliopause) 121.600 AU is 36 (key "0") --> 20,000.00 Hz).
--   2regayoV: Voyager 2 spacecraft's journey within the solar system, each keyboard spans from Earth Launch (August 1977 at	1.012 AU is 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (November 2018 (Heliopause) 119.000 AU is 36 (key "0") --> 20,000.00 Hz).
+-   1regayoV: Voyager 1 spacecraft's journey within the solar system in 36 key steps, from Earth Launch (September 1977 at 1.008 AU = 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing—the plasma boundary where the solar wind ends and interstellar space begins (Aug 2012 at 121.600 AU = 36 (key "0") --> 20,000.00 Hz).
+-   2regayoV: Voyager 2 spacecraft's journey within the solar system in 36 key steps, from Earth Launch (August 1977 at	1.012 AU = 1 (keyboard "Z") --> 20.00 Hz) to Heliopause Crossing (November 2018 (Heliopause) 119.000 AU = 36 (key "0") --> 20,000.00 Hz).
 -   EmptyTemplate: Produces no sounds. Use this as a template to map 36 keys with frequencies in your custom instrument tuning.
 -   Fibonacci: https://oeis.org/A000045
 -   HighlyTotient: https://oeis.org/A097942
