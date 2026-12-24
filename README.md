@@ -2,12 +2,22 @@
 
 A browser-based keyboard instrument inspired by the [Voyager Golden Record](https://en.wikipedia.org/wiki/Voyager_Golden_Record) and Emir Minas.
 
+While most online midi/sf2 instruments take the piano as the visual guide, and then add the option to press physical keyboard keys of a user's device as an input for the virtual piano; regayoV builds it backwards: The 36 keys of the device keyboard is _the_ instrument, and the user chooses which key plays what frequency.
+
 Play it here:
 https://efekerem.github.io/regayoV/ 
 
-![Voyager Golden Record cover, photographed by NASA/JPL](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/500px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)
+Available in light and dark modes:
 
-Logo image: [Voyager Golden Record cover, NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), public domain.
+![light-mode](https://github.com/efekerem/regayoV/blob/main/Screenshots/regayoV-screenshot-light.png)
+
+![dark-mode](https://github.com/efekerem/regayoV/blob/main/Screenshots/regayoV-screenshot-dark.png)
+
+## Logo
+
+![Voyager Golden Record cover, photographed by NASA/JPL](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/330px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg)
+
+Logo image credits: [Voyager Golden Record cover, NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), public domain.
 
 ## Fork and modify, run on GitHub Pages or locally
 
