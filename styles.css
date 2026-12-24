@@ -35,6 +35,11 @@
   --shadow: 0 2px 3px rgb(0 0 0 / 25%), 0 1px 0 rgb(255 255 255 / 4%) inset;
 }
 
+a {
+  color: #f47b39; /* accent color */
+  text-decoration: none;
+}
+
 * { box-sizing: border-box; }
 
 body {
